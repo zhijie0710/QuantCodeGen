@@ -1,0 +1,18 @@
+请实现一个Agent服务：
+
+（1）agent的任务：大模型自动生成代码：
+
+输入prompt，让AI自动生成计算技术指标的代码（技术指标信息，可以参考：https://ta-lib.org/functions/）
+
+数据输入格式：dataframe，日数据，date, open，high，low，close，volume，amount等列
+
+例如：沪深300指数（000300）
+
+大模型可以使用下面网站的免费模型：https://www.dmxapi.cn/
+
+（2）构建一个前端服务聊天界面，在本地开启服务，调用服务实现代码生成功能
+
+请给出一些默认prompt选项，供用户直接学习调用
+
+
+（3）最终提交一个python项目文件。
